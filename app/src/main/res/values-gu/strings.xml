@@ -1,0 +1,10 @@
+<!--For UI Change Language (Gujarati).-->
+
+<resources>
+    <string name="app_name">ભાષા અનુવાદક</string>
+    <string name="translate">અનુવાદ કરો</string>
+    <string name="change_language">ભાષા બદલો</string>
+    <string name="source_text_hint">અનુવાદ માટે ટેક્સ્ટ દાખલ કરો</string>
+    <string name="say_something">કંઈક કહો</string>
+    <string name="translated_text">અનુવાદિત ટેક્સ્ટ</string>
+</resources>

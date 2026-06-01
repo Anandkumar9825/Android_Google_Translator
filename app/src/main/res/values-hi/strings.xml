@@ -1,0 +1,10 @@
+<!--For UI Change Language (Hindi).-->
+
+<resources>
+    <string name="app_name">भाषा अनुवादक</string>
+    <string name="translate">अनुवाद करें</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="source_text_hint">अनुवाद करने के लिए टेक्स्ट दर्ज करें</string>
+    <string name="say_something">कुछ कहें</string>
+    <string name="translated_text">अनुवादित टेक्स्ट</string>
+</resources>

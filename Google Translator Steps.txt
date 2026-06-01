@@ -1,0 +1,28 @@
+1) res -> values -> colors.xml -> Add Colors.
+
+2) res -> values -> themes.xml -> Add Style For Design
+
+3) Add Permissio in Manifest File.
+
+4) Connect Firebase on Google.
+
+5) After creating project on Firebase download .JSON File and paste it into "APP".
+
+5) Add more Dependency in "Build.Gradle" File.
+
+6) Wite Code in "activity_main.xml" .
+
+7) Write Code in "KT" File.
+
+7) Create Layout -> Resources -> Spinner Item -> Root Element=TextView -> Write Code in XML File.
+
+
+8) For PDF -> Give Permission in Manifest -> Then Code in XML And KT File.
+
+
+9) For UI Language Change -> Code in XML and Code in KT
+
+10) Then, create Resource file for languages in res->values
+
+
+

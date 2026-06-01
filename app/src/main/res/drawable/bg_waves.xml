@@ -1,0 +1,7 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:startColor="#2741A6"
+        android:endColor="#3A5ECC"
+        android:angle="270"/>
+    <!-- Add wave pattern as vector or overlay here if desired -->
+</shape>

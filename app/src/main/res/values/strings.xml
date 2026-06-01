@@ -1,0 +1,17 @@
+<!--For UI Change Language (English).-->
+
+<resources>
+    <string name="app_name"> Sahara</string>
+    <string name="translate">Translate</string>
+    <string name="change_language">Change Language</string>
+    <string name="source_text_hint">Enter text to translate</string>
+    <string name="say_something">Say Something</string>
+    <string name="translated_text">Translated Text</string>
+
+    <string name="cd_settings" translatable="false">Settings</string>
+    <string name="cd_swap" translatable="false">Swap languages</string>
+    <string name="cd_mic" translatable="false">Speak</string>
+    <string name="cd_speak" translatable="false">Play translation</string>
+    <string name="cd_home" translatable="false">Home</string>
+
+</resources>

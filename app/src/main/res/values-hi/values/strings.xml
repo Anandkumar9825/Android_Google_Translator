@@ -1,0 +1,10 @@
+<!--For UI Change Language (English).-->
+
+<resources>
+    <string name="app_name">Language Translator</string>
+    <string name="translate">Translate</string>
+    <string name="change_language">Change Language</string>
+    <string name="source_text_hint">Enter text to translate</string>
+    <string name="say_something">Say Something</string>
+    <string name="translated_text">Translated Text</string>
+</resources>

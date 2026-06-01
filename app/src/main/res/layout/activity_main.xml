@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/back"
+    tools:context=".MainActivity">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/headerCard"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+
+        app:cardBackgroundColor="@color/brandBlue"
+        app:cardCornerRadius="28dp"
+        app:shapeAppearanceOverlay="@style/ShapeTopRoundedLarge"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="52dp" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textStyle="bold"
+        android:textSize="26sp"
+        android:textColor="@color/white"
+        app:layout_constraintStart_toStartOf="@id/headerCard"
+        app:layout_constraintTop_toTopOf="@id/headerCard"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp" />
+
+    <ImageButton
+        android:id="@+id/btnSettings"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/languages"
+        android:contentDescription="@string/cd_settings"
+        app:layout_constraintEnd_toEndOf="@id/headerCard"
+        app:layout_constraintTop_toTopOf="@id/headerCard"
+        app:srcCompat="@drawable/ic_mic"
+        app:tint="@color/brandBlue"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Language switch white pill -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/langPill"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="28dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="@id/headerCard"
+        app:layout_constraintEnd_toEndOf="@id/headerCard"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <Spinner
+                android:id="@+id/idFromSpinner"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:contentDescription="@string/cd_swap"
+                app:srcCompat="@drawable/ic_right_arrow"
+                app:tint="@color/brandBlue" />
+
+            <Spinner
+                android:id="@+id/idToSpinner"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                tools:ignore="TouchTargetSizeCheck" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Red source text card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/sourceCard"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        app:cardBackgroundColor="@color/brandRed"
+        app:cardCornerRadius="28dp"
+        app:layout_constraintTop_toBottomOf="@id/langPill"
+        app:layout_constraintStart_toStartOf="@id/headerCard"
+        app:layout_constraintEnd_toEndOf="@id/headerCard"
+        android:layout_marginTop="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/idEditSource"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:hint="Hey, you know where I can find a restaurant?"
+                android:background="@android:color/transparent"
+                android:textColor="@color/white"
+                android:textColorHint="@color/white_70"
+                android:textSize="18sp"
+                android:gravity="top|start"
+                android:inputType="textMultiLine" />
+
+            <ImageButton
+                android:id="@+id/idIVMic"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_gravity="end"
+                android:background="@drawable/bg_circle_white"
+                android:contentDescription="@string/cd_mic"
+                app:srcCompat="@drawable/ic_mic"
+                app:tint="@color/brandRed"
+                tools:ignore="TouchTargetSizeCheck" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- White translated text card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/resultCard"
+        android:layout_width="0dp"
+        android:layout_height="220dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="28dp"
+        app:layout_constraintTop_toBottomOf="@id/sourceCard"
+        app:layout_constraintStart_toStartOf="@id/headerCard"
+        app:layout_constraintEnd_toEndOf="@id/headerCard"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="84dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/idTVTranslatedTV"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:hint="अरे, क्या तुम्हें पता है कि मैं कहाँ रेस्टोरेंट ढूँढ सकता हूँ?"
+                android:textColorHint="@color/black_shade_1"/>
+
+            <ImageButton
+                android:id="@+id/btnSpeaker"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:layout_gravity="end"
+                android:background="@drawable/speaker"
+                android:contentDescription="@string/cd_speak"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <ImageButton
+                android:id="@+id/btnCopy"
+                android:layout_width="37dp"
+                android:layout_height="37dp"
+                android:background="@drawable/copy"
+                android:contentDescription="Copy translated text"
+                android:padding="8dp"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="end"
+                app:layout_constraintBottom_toBottomOf="@id/btnSpeaker"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/btnSpeaker"
+                app:tint="@color/brandRed" />
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Bottom actions -->
+    <Button
+        android:id="@+id/btnDownloadPdf"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Download PDF"
+        app:layout_constraintTop_toBottomOf="@id/resultCard"
+        app:layout_constraintStart_toStartOf="@id/headerCard"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnChangeLanguage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Change Language"
+        app:layout_constraintTop_toBottomOf="@id/resultCard"
+        app:layout_constraintEnd_toEndOf="@id/headerCard"
+        android:layout_marginTop="12dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
